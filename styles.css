@@ -1,0 +1,241 @@
+:root {
+    --bg: #fff5f9;
+    --surface: rgba(255, 255, 255, 0.9);
+    --surface-strong: rgba(255, 240, 244, 0.96);
+    --primary: #ff8fb8;
+    --primary-dark: #b43f6d;
+    --text: #4a2238;
+    --muted: #7c506d;
+    --border: rgba(255, 183, 204, 0.8);
+    --shadow: 0 22px 48px rgba(215, 119, 154, 0.16);
+    color-scheme: light;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    min-height: 100%;
+    background: radial-gradient(circle at top, #fff5f9 0%, #fde5ef 50%, #fff9fb 100%);
+}
+
+body {
+    color: var(--text);
+    transition: background 0.3s ease;
+}
+
+.page-shell {
+    width: min(1080px, 100%);
+    margin: 0 auto;
+    padding: 24px 20px 40px;
+}
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    border-radius: 34px;
+    padding: 34px 30px;
+    background: linear-gradient(135deg, rgba(255, 215, 229, 0.92), rgba(255, 245, 250, 0.95));
+    border: 1px solid rgba(255, 179, 204, 0.9);
+    box-shadow: var(--shadow);
+}
+
+.hero-small {
+    padding: 24px 24px 28px;
+}
+
+.hero__glow {
+    position: absolute;
+    top: -24%;
+    right: -18%;
+    width: 280px;
+    height: 280px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.8), rgba(255, 172, 196, 0));
+    filter: blur(38px);
+}
+
+.hero__content {
+    position: relative;
+    z-index: 1;
+}
+
+.eyebrow {
+    margin: 0 0 10px;
+    font-size: 0.9rem;
+    letter-spacing: 0.24em;
+    color: #9c4a75;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    margin: 0 0 14px;
+    font-size: clamp(2rem, 4vw, 3.4rem);
+    line-height: 1.04;
+    color: #531d38;
+}
+
+.hero__text {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.grid-home {
+    display: grid;
+    gap: 18px;
+    margin-top: 28px;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.day-card,
+.schedule-panel,
+.schedule-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 28px;
+    box-shadow: 0 16px 36px rgba(225, 151, 177, 0.14);
+}
+
+.day-card {
+    padding: 22px 20px;
+}
+
+.day-card h2 {
+    margin: 0 0 10px;
+    font-size: 1.35rem;
+    color: #57223f;
+}
+
+.day-card p {
+    margin: 0 0 10px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 18px;
+    margin-top: 8px;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(135deg, #ff94ba, #fd70a7);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(253, 112, 156, 0.25);
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    color: #7c4366;
+    text-decoration: none;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.back-link:hover {
+    color: #521b38;
+}
+
+.schedule-panel {
+    margin-top: 24px;
+    padding: 24px;
+}
+
+.single-day {
+    display: grid;
+    gap: 18px;
+}
+
+.schedule-card {
+    position: relative;
+    padding: 20px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.schedule-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 42px rgba(215, 115, 150, 0.18);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+    color: #8d4f75;
+    font-weight: 700;
+}
+
+.schedule-card p {
+    margin: 0;
+    color: #6b4760;
+    line-height: 1.7;
+}
+
+.tag {
+    display: inline-flex;
+    margin-top: 14px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(255, 186, 211, 0.2);
+    color: #894068;
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.page-footer {
+    margin-top: 26px;
+    padding: 18px 20px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 208, 220, 0.9);
+    color: #7e546c;
+    text-align: center;
+    font-size: 0.98rem;
+}
+
+.fade-in {
+    animation: fadeIn 0.35s ease both;
+}
+
+.fade-out {
+    animation: fadeOut 0.25s ease both;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; transform: translateY(0); }
+    to { opacity: 0; transform: translateY(-12px); }
+}
+
+@media (max-width: 720px) {
+    .hero,
+    .schedule-panel,
+    .day-card,
+    .page-footer {
+        padding: 20px;
+    }
+
+    .grid-home {
+        grid-template-columns: 1fr;
+    }
+}
